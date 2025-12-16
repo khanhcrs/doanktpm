@@ -1,0 +1,137 @@
+.loginsignup {
+     width: 100%;
+    min-height: 100vh;
+    background: #fce3fe;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 clamp(16px, 6vw, 40px);
+    box-sizing: border-box;
+}
+
+.loginsignup-container {
+    width: 100%;
+    max-width: 540px;
+    background: white;
+    padding: clamp(32px, 5vw, 48px) clamp(28px, 5vw, 48px);
+    box-sizing: border-box;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.08);
+    border-radius: 18px;
+}
+
+.loginsignup-container h1 {
+    margin: 12px 0 24px;
+    text-align: center;
+}
+
+.loginsignup-fields {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.loginsignup-fields input {
+    height: 72px;
+    width: 100%;
+    padding-left: 20px;
+    outline: none;
+    color: #5c5c5c;
+    border: 1px solid #c9c9c9;
+    font-size: 18px;
+}
+
+.loginsignup-container button {
+     width: 100%;
+    height: 64px;
+    color: white;
+    background: #ff4141;
+    margin-top: 12px;
+    font-size: 22px;
+    font-weight: 600;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.loginsignup-container button:hover:not(:disabled) {
+    transform: translateY(-1px);
+    box-shadow: 0 12px 24px rgba(255, 65, 65, 0.25);
+}
+
+.loginsignup-login {
+        margin-top: 28px;
+    color: #5c5c5c;
+    font-size: 18px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.loginsignup-login span {
+    color: #ff4141;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.loginsignup-message {
+    margin-top: 16px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.loginsignup-message.error {
+    color: #b91c1c;
+}
+
+.loginsignup-message.success {
+    color: #047857;
+}
+
+@media(max-width: 1024px) {
+    .loginsignup {
+        padding: 0 clamp(12px, 8vw, 28px);
+    }
+
+    .loginsignup-container {
+        padding: 28px 36px;
+    }
+
+    .loginsignup-container button {
+        height: 58px;
+        font-size: 20px;
+    }
+}
+
+@media(max-width: 640px) {
+     .loginsignup {
+        padding: 0 16px;
+        
+    }
+    .loginsignup-container {
+        padding: 24px;
+                border-radius: 14px;
+
+    }
+
+    .loginsignup-container h1 {
+        font-size: 24px;
+                margin-bottom: 18px;
+
+    }
+
+    .loginsignup-fields {
+        gap: 18px;
+   
+    }
+
+    .loginsignup-fields input {
+        height: 54px;
+        font-size: 16px;
+    }
+
+    .loginsignup-container button {
+        height: 54px;
+        font-size: 18px;
+    }
+}
+
